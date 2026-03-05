@@ -1,6 +1,4 @@
-# 🐍 Blind 75 — Python DSA Mastery (From a JS Dev's Perspective)
-
-> You know JS well. You understand Python syntax. Now let's **master DSA** the right way.
+# 🐍 Blind 75 — Python DSA Mastery 
 
 ---
 
@@ -17,7 +15,7 @@ Mastering these 75 problems = mastering ~90% of interview patterns.
 
 | # | Topic | Problems | Estimated Time |
 |---|-------|----------|----------------|
-| 00 | Python for JS Devs (MUST READ FIRST) | - | 1 day |
+
 | 01 | Arrays & Hashing | 9 problems | 3-4 days |
 | 02 | Two Pointers | 5 problems | 2 days |
 | 03 | Sliding Window | 4 problems | 2 days |
@@ -123,4 +121,4 @@ PROBLEM_NAME.py
 
 ---
 
-Good luck! The goal isn't to memorize — it's to **recognize patterns**. 🚀
+Good luck! The goal isn't to memorize — it's to **recognize patterns**. 
