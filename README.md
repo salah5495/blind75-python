@@ -1,6 +1,5 @@
 # 🐍 Blind 75 — Python DSA Mastery 
 
----
 
 ## 📋 What Is Blind 75?
 
